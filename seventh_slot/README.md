@@ -2,10 +2,14 @@
 
 A seventh playable character for Borderlands 2.
 
-Samuel Jakobs is a Jakobs heir who slips into **Reverie**: a waking dream where time slows,
-the world drains and then floods with colour, and other Samuels step out of nowhere to empty
-their guns into every head he can see. Kill the marked target and Reverie can run again,
-chaining deeper each time.
+Samuel Jakobs was born to the oldest name in guns, and the family gave him what it gives every
+heir: a steady hand, a good revolver, and a name to live up to.
+
+The Jakobs never trusted machines. So when the hand began to shake, they kept it quiet, and paid
+to have one placed behind his eyes: a digistruct lattice, threaded through the brain, built to
+hold him still.
+
+Walk off into the wasteland, slip into the reverie
 
 - His own action skill, **Reverie**, with build-up, slow-motion, clones, and a jump that swaps
   places with any of them.
