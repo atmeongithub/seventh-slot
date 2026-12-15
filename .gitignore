@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+seventh_slot/logs/
+seventh_slot/bridge/
+*.sdkmod
